@@ -15,32 +15,28 @@ prompt? Obtuviste lo que esperabas? Que cambiarias la proxima vez?]
 
 2.
 ============================================================ CONSULTA
-#[numero] Etapa del proyecto: [Etapa 1 / Etapa 2 / Etapa 3] Fecha:
+#[numero] Etapa del proyecto: [Etapa 1 ] Fecha: 18/05/2026
 [DD/MM/AAAA] ------------------------------------------------------------
-PROMPT ENVIADO A COPILOT: [Copiar aqui el texto exacto que se escribio en
-Copilot] ------------------------------------------------------------
-RESPUESTA RECIBIDA (resumen breve): [Resumir en no mas de tres oraciones que
-respondio Copilot] ----------------------------------------------------------
+PROMPT ENVIADO A COPILOT: [desde la linea 21 has un encabezado con la imagen y 2 burbujas donde indique un destino turistico con la fecha de salida y pasajeros a bordo, ademas un boton que diga buscar destino pero ninguno de los 3 debe funcionar] ------------------------------------------------------------
+RESPUESTA RECIBIDA (resumen breve): [codigo de encabezado con imagenes] ----------------------------------------------------------
 -- USO EN EL PROYECTO: [Explicar con tus propias palabras si usaste la
 respuesta tal cual, si la modificaste o si la descartaste. Indicar por que
 tomaste esa decision.] ------------------------------------------------------
------- REFLEXION PERSONAL: [Escribir con tus propias palabras: fue util el
-prompt? Obtuviste lo que esperabas? Que cambiarias la proxima vez?]
+------ REFLEXION PERSONAL: [realize un cambio ya que no me acomdaba la imagen como
+yo queria, cambiaria los tamaños de imagen la proxima vez]
 ============================================================
 
 3.
 ============================================================ CONSULTA
-#[numero] Etapa del proyecto: [Etapa 1 / Etapa 2 / Etapa 3] Fecha:
+#[numero] Etapa del proyecto: [Etapa 1] Fecha: 18/06/2026
 [DD/MM/AAAA] ------------------------------------------------------------
-PROMPT ENVIADO A COPILOT: [Copiar aqui el texto exacto que se escribio en
-Copilot] ------------------------------------------------------------
+PROMPT ENVIADO A COPILOT: [deje instrucciones desde la linea 44 realizalo y aplica los estilos, recuerda que el color principal de la empresa es el naranja] ------------------------------------------------------------
 RESPUESTA RECIBIDA (resumen breve): [Resumir en no mas de tres oraciones que
 respondio Copilot] ----------------------------------------------------------
 -- USO EN EL PROYECTO: [Explicar con tus propias palabras si usaste la
 respuesta tal cual, si la modificaste o si la descartaste. Indicar por que
 tomaste esa decision.] ------------------------------------------------------
------- REFLEXION PERSONAL: [Escribir con tus propias palabras: fue util el
-prompt? Obtuviste lo que esperabas? Que cambiarias la proxima vez?]
+------ REFLEXION PERSONAL: [no fue util, inserto las imagenes mal y las tuve que acomodar, ademas no aplico los estilos solicitados]
 ============================================================
 
 4.

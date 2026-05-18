@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ViajarYa!</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <nav>
@@ -22,24 +23,46 @@
     <img src="./assets/images/turismo.jpg" alt="ViajarYa">
     <p>Viajes economicos para todos!</p> 
 
-    <!-- Nueva sección -->
+    <!-- Grilla de destinos -->
     <section>
         <h2>Explora nuestros destinos</h2>
-        <div class="destinos">
-            <!-- Burbuja 1 -->
-            <div class="burbuja">
-                <h3>Destino: Cancún</h3>
-                <p>Fecha de salida: 2026-06-15</p>
-                <p>Pasajeros: 2</p>
+        <div class="destinos-grid">
+            <!-- Tarjeta 1 -->
+            <div class="tarjeta" style="background-image: url('./assets/images/hawai.jpg');">
+                <h2>Destino: Hawai</h2>
+                <h3>Hawai con sus hermosas playas son el mejor lugar para visitar!</h3>
+                <h4>Valor: $650.000 CLP (valor puede cambiar)</h4>
             </div>
-            <!-- Burbuja 2 -->
-            <div class="burbuja">
-                <h3>Destino: París</h3>
-                <p>Fecha de salida: 2026-07-10</p>
-                <p>Pasajeros: 4</p>
+            <!-- Tarjeta 2 -->
+            <div class="tarjeta" style="background-image: url('./assets/images/portada antofagasta.webp');">
+                <h2>Destino: Portada de Antofagasta</h2>
+                <h3>La roca, ¡qué buen lugar para visitar!</h3>
+                <h4>Valor: $999.999 CLP (valor puede cambiar)</h4>
+            </div>
+            <!-- Tarjeta 3 -->
+            <div class="tarjeta" style="background-image: url('./assets/images/ruinas wanchaca.webp');">
+                <h2>Destino: Ruinas de Huanchaca</h2>
+                <h3>Ruinas antiguas de Antofagasta</h3>
+                <h4>Valor: $0.1 CLP (valor puede cambiar)</h4>
+            </div>
+            <!-- Tarjeta 4 -->
+            <div class="tarjeta" style="background-image: url('./assets/images/salto laja.webp');">
+                <h2>Destino: Salto del Laja</h2>
+                <h3>¡El mejor destino de Chile! Si te gusta relajarte y el agua fría</h3>
+                <h4>Valor: $250.000 CLP (valor puede cambiar)</h4>
             </div>
         </div>
-        <button>Buscar destino</button>
+    </section>
+
+    <!-- Servicios -->
+    <section class="servicios">
+        <h2>Servicios que ofrecemos</h2>
+        <ul>
+            <li>Paquetes todo incluido</li>
+            <li>Cruceros</li>
+            <li>Viajes de egresados</li>
+            <li>Turismo de aventura</li>
+        </ul>
     </section>
 </body>
 </html>
